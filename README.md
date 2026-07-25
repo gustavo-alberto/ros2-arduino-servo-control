@@ -50,8 +50,10 @@ This project demonstrates how to control an SG90 servo motor connected to an Ard
 ## Hardware Setup
 
 **Arduino UNO + SG90 Servo**
+<img width="1530" height="691" alt="wiring" src="https://github.com/user-attachments/assets/1426f779-edfa-44b6-85fd-0fd72dc02bb1" />
+<img width="1280" height="720" alt="hardware-wiring" src="https://github.com/user-attachments/assets/14ac4be0-aa62-4ae3-a9ab-c11e59404b32" />
 
-![Wiring diagram placeholder](docs/images/wiring.png)
+
 
 <!-- Placeholder: add a wiring diagram or photo of the connections -->
 
