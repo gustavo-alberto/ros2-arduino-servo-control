@@ -1,10 +1,9 @@
+
 # ros2-arduino-servo-control
 
 A ROS 2 + Arduino UNO example project for controlling an SG90 servo motor via serial communication. Includes a ROS 2 node, Arduino firmware, and step-by-step setup instructions.
 
-![Project overview placeholder](docs/images/overview.png)
-
-<!-- Placeholder: add a photo of the full setup (laptop + Arduino + servo) -->
+<img width="600" height="338" alt="output" src="https://github.com/user-attachments/assets/05dff208-8dcf-41a4-8b65-49cdd6a412a6" />
 
 ## Overview
 
@@ -15,8 +14,6 @@ This project demonstrates how to control an SG90 servo motor connected to an Ard
 - Writing the Arduino firmware
 - Writing the ROS 2 node that sends servo angle commands over serial
 - Building, running, and testing the system
-
-**Demo video:** [Insert video link here]
 
 ---
 
@@ -50,12 +47,9 @@ This project demonstrates how to control an SG90 servo motor connected to an Ard
 ## Hardware Setup
 
 **Arduino UNO + SG90 Servo**
-<img width="1530" height="691" alt="wiring" src="https://github.com/user-attachments/assets/1426f779-edfa-44b6-85fd-0fd72dc02bb1" />
-<img width="1280" height="720" alt="hardware-wiring" src="https://github.com/user-attachments/assets/14ac4be0-aa62-4ae3-a9ab-c11e59404b32" />
 
-
-
-<!-- Placeholder: add a wiring diagram or photo of the connections -->
+<img width="765" height="345" alt="wiring" src="https://github.com/user-attachments/assets/1426f779-edfa-44b6-85fd-0fd72dc02bb1" />
+<img width="640" height="360" alt="hardware-wiring" src="https://github.com/user-attachments/assets/14ac4be0-aa62-4ae3-a9ab-c11e59404b32" />
 
 For this simple, low-load demonstration, the servo is powered directly from the Arduino's pins:
 
