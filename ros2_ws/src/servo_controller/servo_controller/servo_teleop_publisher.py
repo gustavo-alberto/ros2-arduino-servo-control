@@ -21,18 +21,18 @@ class ServoTeleopPublisher(Node):
         super().__init__('servo_teleop_publisher')
         self.publisher_ = self.create_publisher(UInt16, 'servo_angle', 10)
 
-        self.angle = 90  # posição inicial (meio do curso)
-        self.step = 5     # graus por tecla pressionada
+        self.angle = 90  # initial position (mid stroke)
+        self.step = 5     # degrees per key press
 
         self.get_logger().info(
-            'Servo Teleop iniciado. Use "a" (diminuir), "d" (aumentar), "q" (sair).'
+            'Servo Teleop started. Use "a" (decrease), "d" (increase), "q" (quit).'
         )
 
     def publish_angle(self):
         msg = UInt16()
         msg.data = self.angle
         self.publisher_.publish(msg)
-        self.get_logger().info(f'Ângulo publicado: {self.angle}')
+        self.get_logger().info(f'Published angle: {self.angle}')
 
 
 def main(args=None):
@@ -42,7 +42,7 @@ def main(args=None):
     settings = termios.tcgetattr(sys.stdin)
 
     try:
-        node.publish_angle()  # publica o ângulo inicial
+        node.publish_angle()  # publish the initial angle
 
         while rclpy.ok():
             key = get_key(settings)
@@ -66,4 +66,3 @@ def main(args=None):
 
 if __name__ == '__main__':
     main()
-
